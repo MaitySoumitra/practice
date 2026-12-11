@@ -4,6 +4,8 @@ from database import engine, session
 from sqlalchemy.orm import Session
 from model import Product
 import database_model
+import utils.transport
+import utils.session
 database_model.Base.metadata.create_all(bind=engine)
 
 
